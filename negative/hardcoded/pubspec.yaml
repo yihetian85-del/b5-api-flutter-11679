@@ -1,0 +1,22 @@
+name: qinglan_ferry
+description: >-
+  Synthetic B5 Flutter API-integration task for a ferry ticket counter
+  (B5-API-FLUTTER-11679).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.14.0 <4.0.0"
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

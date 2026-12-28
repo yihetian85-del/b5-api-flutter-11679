@@ -1,0 +1,7 @@
+name: qinglan_ferry_mock_api
+description: Synthetic local-only HTTP API for the B5-API-FLUTTER-11679 Flutter task.
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ">=3.14.0 <4.0.0"
